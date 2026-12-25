@@ -1,0 +1,6 @@
+body { margin: auto; padding: 3rem 6vw; max-width: 42rem; color: #172f39; background: #f9fbfa; font: 1.1rem/1.65 system-ui, sans-serif }
+header, footer { font-weight: 600 }
+h1 { margin: 3rem 0 1.5rem; font-size: clamp(1.7rem, 5vw, 2.45rem); line-height: 1.18; overflow-wrap: anywhere }
+h2 { margin: 2rem 0 .4rem; font-size: 1.3rem }
+a { color: #006558; text-underline-offset: .22em }
+footer { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid #bdd4d0 }
